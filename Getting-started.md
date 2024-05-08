@@ -4,6 +4,7 @@ Here you can find information on what resources are good to know about and how t
 
 ## Software
 #### Repositories
+
 - [controller](https://github.com/LiU-SeeGoals/controller) - Here you can find the "ai" and everything related to controlling the robots through software.
 
 - [Gameviewer](https://github.com/LiU-SeeGoals/Gameviewer) - Here you can find the software that is used to visualize the game.
@@ -25,7 +26,7 @@ To get started you need to have the following, install them either by following 
 - npm - For web evelopment.
 
 #### Resources
-Read through the repo REAMEs and wiki related to software, there is usually a lot of good information there. 
+Read through the repo REAMEs and wiki related to software, there is usually a lot of good information there, the dev branches probably have more up to date stuff.
 
 ## Firmware
 
