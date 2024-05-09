@@ -16,7 +16,7 @@ Here you can find information on what resources are good to know about and how t
 - [docker](https://github.com/LiU-SeeGoals/docker) - This repo contains the docker-compose file that is used by Gameviewer and controller.
 
 #### Environment
-To get started you need to have the following, install them either by following the links or using your favorite package manager.:
+To get started you need to have the following, install them either by following the links or using your favorite package manager:
 
 
 - [go](https://golang.org/doc/install) - The controller is written in Go.
