@@ -28,6 +28,8 @@ To get started you need to have the following, install them either by following 
 #### Resources
 Read through the repo REAMEs and wiki related to software, there is usually a lot of good information there, the dev branches probably have more up to date stuff.
 
+It's a good idea to look through the SSL website, especially [the rules](https://ssl.robocup.org/rules/) if you are going to implement any strategy or special stage of the game.
+
 ## Firmware
 
 #### Repositories
