@@ -23,10 +23,10 @@ To get started you need to have the following, install them either by following 
 
 - [docker](https://docs.docker.com/get-docker/) and [docker-compose](https://docs.docker.com/compose/install/) - All repos used by the software team requires docker and docker-compose.
 
-- npm - For web evelopment.
+- npm - For web development.
 
 #### Resources
-Read through the repo REAMEs and wiki related to software, there is usually a lot of good information there, the dev branches probably have more up to date stuff.
+Read through the repo REAME on the project you're working on, there is usually a lot of good information there, the dev branches probably have more up to date stuff. Also read the wiki related to software and the [SeeGoals Go standard](https://github.com/LiU-SeeGoals/wiki/wiki/1.1.-Processes-&-Standards#seegoal---go-coding-standard).
 
 It's a good idea to look through the SSL website, especially [the rules](https://ssl.robocup.org/rules/) if you are going to implement any strategy or special stage of the game.
 
